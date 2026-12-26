@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bram Servais — Biomedical Engineering | Brain-on-a-Chip &amp; Engineered Brain Models</title>
+  <meta name="description" content="Academic research profile and open companion pages of Bram Servais (University of Melbourne): brain-on-a-chip platforms, brain organoids, physiological relevance, and microfluidic bioengineering.">
+  <meta name="author" content="Bram Servais">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bramservais.github.io/">
+  <meta property="og:title" content="Bram Servais — Engineered Brain Models &amp; Microfluidics">
+  <meta property="og:description" content="Research publications, structured summaries, and open resources from Bram Servais, Department of Biomedical Engineering, The University of Melbourne.">
+
+  <!-- =====================================================================
+       TRAFFIC MONITORING (OPTIONAL — FREE, NO COOKIE BANNER NEEDED)
+       Uncomment ONE of the lines below after creating a free account:
+
+       Option A — GoatCounter (https://www.goatcounter.com — great for seeing
+       referrers like chatgpt.com, perplexity.ai, scholar.google.com):
+       <script data-goatcounter="https://YOUR_SITE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+       Option B — Cloudflare Web Analytics (https://www.cloudflare.com/web-analytics/):
+       <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CLOUDFLARE_TOKEN"}'></script>
+       ===================================================================== -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Bram Servais",
+    "url": "https://bramservais.github.io/",
+    "givenName": "Bram",
+    "familyName": "Servais",
+    "jobTitle": "PhD Researcher in Biomedical Engineering",
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "The University of Melbourne",
+        "department": "Department of Biomedical Engineering"
+      },
+      {
+        "@type": "Organization",
+        "name": "The Graeme Clark Institute"
+      }
+    ],
+    "identifier": "https://orcid.org/0000-0002-0408-6759",
+    "sameAs": [
+      "https://orcid.org/0000-0002-0408-6759",
+      "https://github.com/bramservais"
+    ],
+    "knowsAbout": [
+      "Brain-on-a-chip",
+      "Brain organoids",
+      "Engineered brain models",
+      "Microfluidics",
+      "Physiological relevance",
+      "Neural interfaces",
+      "Synthetic biological intelligence"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+      --accent-soft: #e0f2fe;
+      --accent-text: #075985;
+      --oa-bg: #dcfce7;
+      --oa-text: #166534;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-subtle: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1f2937;
+        --accent: #38bdf8;
+        --accent-soft: #0c4a6e;
+        --accent-text: #bae6fd;
+        --oa-bg: #14532d;
+        --oa-text: #bbf7d0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .subtitle {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .bio {
+      margin: 0 0 18px;
+      max-width: 72ch;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+    .pill:hover { border-color: var(--accent); color: var(--accent); }
+    .pill-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    @media (prefers-color-scheme: dark) {
+      .pill-primary { color: #0b1120; }
+    }
+    .pill-primary:hover { opacity: 0.92; color: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .pill-primary:hover { color: #0b1120; }
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin: 34px 0 14px;
+      letter-spacing: -0.01em;
+    }
+    .featured {
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-bottom: 24px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: var(--accent-soft);
+      color: var(--accent-text);
+    }
+    .badge-oa {
+      background: var(--oa-bg);
+      color: var(--oa-text);
+    }
+    .paper-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .paper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+    }
+    .paper h3 {
+      margin: 0 0 4px;
+      font-size: 1.05rem;
+      line-height: 1.35;
+    }
+    .paper h3 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+    .paper h3 a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 8px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.88rem;
+      margin-top: 8px;
+    }
+    .actions a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .actions a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bram Servais</h1>
+      <p class="subtitle">PhD Researcher · Department of Biomedical Engineering &amp; Graeme Clark Institute · The University of Melbourne</p>
+      <p class="bio">
+        Researching engineered human brain models, brain-on-a-chip microphysiological systems, monolithic microfluidic fabrication, and rigorous frameworks for evaluating physiological relevance across neuroscience and bioengineering applications.
+      </p>
+      <div class="links">
+        <a class="pill pill-primary" href="./physiological-relevance-brain-models/">Featured Paper Companion Page &rarr;</a>
+        <a class="pill" href="https://orcid.org/0000-0002-0408-6759" target="_blank" rel="noopener">ORCID: 0000-0002-0408-6759</a>
+        <!-- Add your Google Scholar & LinkedIn URLs below when ready -->
+        <!-- <a class="pill" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a> -->
+        <!-- <a class="pill" href="https://www.linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener">LinkedIn</a> -->
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="featured-heading">
+        <h2 id="featured-heading">Featured Open Companion Page</h2>
+        <article class="featured">
+          <div class="badges">
+            <span class="badge">Opinion · Organoids (2026)</span>
+            <span class="badge badge-oa">Gold Open Access · CC-BY 4.0</span>
+          </div>
+          <h3 style="margin:0 0 6px; font-size:1.2rem;">
+            <a href="./physiological-relevance-brain-models/" style="color:var(--text); text-decoration:none;">
+              Physiological Relevance of Engineered Brain Models
+            </a>
+          </h3>
+          <p class="meta"><strong>Bram Servais</strong>, David John Collins, David R. Nisbet · <em>Organoids</em> 5(3), 25 (2026)</p>
+          <p style="margin:0 0 14px;">
+            Why "physiological relevance" should not be treated as a universal measure of brain organoid or brain-on-a-chip quality—and how evaluation criteria shift across disease modeling, therapeutic screening, clinical translation, single-cell atlas interpretation, animal-model comparison, and synthetic biological intelligence.
+          </p>
+          <div class="links">
+            <a class="pill pill-primary" href="./physiological-relevance-brain-models/">Read Full Text, Figure 1 &amp; Summary</a>
+            <a class="pill" href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">Publisher DOI (MDPI)</a>
+            <a class="pill" href="https://www.mdpi.com/2674-1172/5/3/25/pdf?version=1785925727" target="_blank" rel="noopener">Direct PDF (CC-BY)</a>
+          </div>
+        </article>
+      </section>
+
+      <section aria-labelledby="peer-reviewed-heading">
+        <h2 id="peer-reviewed-heading">Peer-Reviewed Journal Articles &amp; Reviews</h2>
+        <div class="paper-list">
+
+          <article class="paper">
+            <div class="badges">
+              <span class="badge">2026</span>
+              <span class="badge badge-oa">Gold OA · Companion Page</span>
+            </div>
+            <h3><a href="./physiological-relevance-brain-models/">Physiological Relevance of Engineered Brain Models</a></h3>
+            <p class="meta"><strong>B. Servais</strong>, D. J. Collins, D. R. Nisbet · <em>Organoids</em>, 5(3), 25 (2026)</p>
+            <div class="actions">
+              <a href="./physiological-relevance-brain-models/">Companion Page</a>
+              <a href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">DOI: 10.3390/organoids5030025</a>
+              <a href="https://www.mdpi.com/2674-1172/5/3/25/pdf?version=1785925727" target="_blank" rel="noopener">PDF</a>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="badges"><span class="badge">2026</span></div>
+            <h3><a href="https://doi.org/10.1039/d5lc00950b" target="_blank" rel="noopener">Castable 3D monolithic microfluidic devices</a></h3>
+            <p class="meta"><strong>B. Servais</strong>, D. R. Nisbet, D. J. Collins · <em>Lab on a Chip</em> (2026)</p>
+            <div class="actions">
+              <a href="https://doi.org/10.1039/d5lc00950b" target="_blank" rel="noopener">DOI: 10.1039/d5lc00950b</a>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="badges"><span class="badge">2025</span></div>
+            <h3><a href="https://doi.org/10.1177/10738584251321438" target="_blank" rel="noopener">Harnessing Intelligence from Brain Cells In Vitro</a></h3>
+            <p class="meta">B. J. Kagan, F. Habibollahi, B. Watmuff, S. A. Azadi, F. Doensen, A. Loeffler, S. H. Byun, <strong>B. Servais</strong>, C. Desouza, K. D. Abu-Bonsrah, N. Kerlero de Rosbo · <em>The Neuroscientist</em> (2025)</p>
+            <div class="actions">
+              <a href="https://doi.org/10.1177/10738584251321438" target="_blank" rel="noopener">DOI: 10.1177/10738584251321438</a>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="badges"><span class="badge">2025</span></div>
+            <h3><a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">Improved acoustic holograms using simulated annealing</a></h3>
+            <p class="meta">G. Weerasinghe, <strong>B. Servais</strong>, D. E. Heath, S. T. Martin, D. J. Collins · <em>Biomicrofluidics</em>, 19(2), 024105 (2025)</p>
+            <div class="actions">
+              <a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">DOI: 10.1063/5.0258632</a>
+            </div>
+          </article>
+
+          <article class="paper">
+            <div class="badges"><span class="badge">2024 · Review</span></div>
+            <h3><a href="https://doi.org/10.1038/s44222-024-00184-3" target="_blank" rel="noopener">Engineering brain-on-a-chip platforms</a></h3>
+            <p class="meta"><strong>B. Servais</strong>, N. Mahmoudi, V. Gautam, W. Tong, M. R. Ibbotson, D. R. Nisbet, D. J. Collins · <em>Nature Reviews Bioengineering</em>, 2(8), 691–709 (2024)</p>
+            <div class="actions">
+              <a href="https://doi.org/10.1038/s44222-024-00184-3" target="_blank" rel="noopener">DOI: 10.1038/s44222-024-00184-3</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section aria-labelledby="commentary-heading">
+        <h2 id="commentary-heading">Commentary, Correspondence &amp; Science Communication</h2>
+        <div class="paper-list">
+
+          <article class="paper">
+            <h3><a href="https://doi.org/10.1038/d41586-025-03922-8" target="_blank" rel="noopener">Ease the EU postdoc job market with better routes to innovation</a></h3>
+            <p class="meta"><strong>B. Servais</strong> · <em>Nature</em> Correspondence (2025) · <a href="https://doi.org/10.1038/d41586-025-03922-8" target="_blank" rel="noopener">10.1038/d41586-025-03922-8</a></p>
+          </article>
+
+          <article class="paper">
+            <h3><a href="https://doi.org/10.64628/aa.vqh5jwag7" target="_blank" rel="noopener">How scientists are growing computers from human brain cells – and why they want to keep doing it</a></h3>
+            <p class="meta"><strong>B. Servais</strong> · <em>The Conversation</em> (2025) · <a href="https://doi.org/10.64628/aa.vqh5jwag7" target="_blank" rel="noopener">10.64628/aa.vqh5jwag7</a></p>
+          </article>
+
+          <article class="paper">
+            <h3><a href="https://doi.org/10.1126/science.adx0308" target="_blank" rel="noopener">Science safeguards (NextGen Voices)</a></h3>
+            <p class="meta">Z. Wang, S. Shakir, <strong>B. Servais</strong>, et al. · <em>Science</em> (2025) · <a href="https://doi.org/10.1126/science.adx0308" target="_blank" rel="noopener">10.1126/science.adx0308</a></p>
+          </article>
+
+          <article class="paper">
+            <h3><a href="https://doi.org/10.1126/science.adr0734" target="_blank" rel="noopener">Preventing bad behavior in academia (NextGen Voices)</a></h3>
+            <p class="meta">R. da Cruz Albino, …, <strong>B. Servais</strong>, et al. · <em>Science</em> (2024) · <a href="https://doi.org/10.1126/science.adr0734" target="_blank" rel="noopener">10.1126/science.adr0734</a></p>
+          </article>
+
+          <article class="paper">
+            <h3><a href="https://doi.org/10.1038/d41586-023-02436-5" target="_blank" rel="noopener">Research-impact bonds: young scientists lose out</a></h3>
+            <p class="meta"><strong>B. Servais</strong> · <em>Nature</em> Correspondence (2023) · <a href="https://doi.org/10.1038/d41586-023-02436-5" target="_blank" rel="noopener">10.1038/d41586-023-02436-5</a></p>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Hosted on GitHub Pages · Structured with Schema.org metadata for open scientific discovery.</p>
+    </footer>
+  </div>
+</body>
+</html>

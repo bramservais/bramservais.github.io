@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this companion resource or cite the paper, please use the metadata below."
+title: "Physiological Relevance of Engineered Brain Models — Companion Resource"
+authors:
+  - family-names: "Servais"
+    given-names: "Bram"
+    orcid: "https://orcid.org/0000-0002-0408-6759"
+    affiliation: "The University of Melbourne"
+  - family-names: "Collins"
+    given-names: "David John"
+    orcid: "https://orcid.org/0000-0001-5382-9718"
+    affiliation: "The University of Melbourne"
+  - family-names: "Nisbet"
+    given-names: "David R."
+    orcid: "https://orcid.org/0000-0002-1343-0769"
+    affiliation: "The University of Melbourne"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Servais"
+      given-names: "Bram"
+      orcid: "https://orcid.org/0000-0002-0408-6759"
+    - family-names: "Collins"
+      given-names: "David John"
+      orcid: "https://orcid.org/0000-0001-5382-9718"
+    - family-names: "Nisbet"
+      given-names: "David R."
+      orcid: "https://orcid.org/0000-0002-1343-0769"
+  title: "Physiological Relevance of Engineered Brain Models"
+  journal: "Organoids"
+  volume: 5
+  issue: 3
+  start: 25
+  year: 2026
+  doi: "10.3390/organoids5030025"
+  url: "https://doi.org/10.3390/organoids5030025"
