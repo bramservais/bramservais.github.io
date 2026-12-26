@@ -7,6 +7,7 @@
   <meta name="description" content="Engineered brain models, including brain organoids and brain-on-a-chip systems, are generally assessed in terms of their physiological relevance. Open-access Opinion article in Organoids 2026, 5(3), 25 (CC-BY 4.0).">
   <meta name="keywords" content="brain organoids, brain-on-a-chip, physiological relevance, engineered brain models, synthetic biological intelligence">
   <link rel="stylesheet" href="../style.css">
+  <script src="../theme.js"></script>
 
   <meta name="citation_title" content="Physiological Relevance of Engineered Brain Models">
   <meta name="citation_author" content="Servais, Bram">
@@ -110,13 +111,35 @@
   <script data-goatcounter="https://bramservais.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-  <div class="container">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="site-nav-inner">
+      <a class="site-brand" href="../">Bram Servais</a>
+      <ul class="nav-links">
+        <li><a href="../">about</a></li>
+        <li><a href="../papers/" aria-current="page">papers</a></li>
+        <li><a href="../writing/">writing</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+            </svg>
+            <span class="theme-label">Theme</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="container-narrow">
     <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="../">&larr; Bram Servais</a> / Organoids (2026)
+      <a href="../papers/">&larr; Papers</a> / Organoids (2026)
     </nav>
 
     <article>
-      <header>
+      <header class="paper-header">
         <h1>Physiological Relevance of Engineered Brain Models</h1>
         <p class="authors">
           <a href="https://orcid.org/0000-0002-0408-6759" target="_blank" rel="noopener"><strong>Bram Servais</strong></a><sup>1,2,*</sup>,
@@ -306,12 +329,12 @@
         </ol>
       </section>
     </article>
+  </main>
 
-    <footer>
-      © 2026 by the authors. Originally published in <em>Organoids</em> 2026, 5(3), 25 (<a href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">10.3390/organoids5030025</a>), MDPI, under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.<br>
-      <a href="../">&larr; Back to Bram Servais</a>
-    </footer>
-  </div>
+  <footer class="site-footer site-footer-narrow">
+    © 2026 by the authors. Originally published in <em>Organoids</em> 2026, 5(3), 25 (<a href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">10.3390/organoids5030025</a>), MDPI, under the <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> license.<br>
+    <a href="../papers/">&larr; Back to Papers</a>
+  </footer>
 
   <script>
     function copyBibtex(btn) {
