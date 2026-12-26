@@ -3,7 +3,7 @@
 **ORCID:** https://orcid.org/0000-0002-0408-6759  
 **ResearchGate:** https://www.researchgate.net/profile/Bram-Servais
 
-Bram Servais is a bioengineer working across micro- and nanotechnology, alternatives to animal models, and organoid intelligence, with broader interests in ethics, animal rights, global health, international development, and science communication. He has worked and trained at KU Leuven, imec, VIB, ETH Zurich, Cortical Labs, and The University of Melbourne. Alongside his research, he writes for wider audiences and welcomes invitations for opinion pieces and science communication.
+Bram Servais is a bioengineer working across micro- and nanotechnology, alternatives to animal models, and organoid intelligence, with broader interests in ethics, animal rights, global health, international development, and science communication. He has worked and trained at KU Leuven, imec, VIB, ETH Zurich, Cortical Labs, and The University of Melbourne. Alongside his research, he writes for wider audiences in English and Dutch and welcomes invitations for opinion pieces and science communication.
 
 ## Publications
 
