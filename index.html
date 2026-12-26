@@ -11,18 +11,6 @@
   <meta property="og:title" content="Bram Servais — Engineered Brain Models &amp; Microfluidics">
   <meta property="og:description" content="Research publications, structured summaries, and open resources from Bram Servais, Department of Biomedical Engineering, The University of Melbourne.">
 
-  <!-- =====================================================================
-       TRAFFIC MONITORING (OPTIONAL — FREE, NO COOKIE BANNER NEEDED)
-       Uncomment ONE of the lines below after creating a free account:
-
-       Option A — GoatCounter (https://www.goatcounter.com — great for seeing
-       referrers like chatgpt.com, perplexity.ai, scholar.google.com):
-       <script data-goatcounter="https://YOUR_SITE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-
-       Option B — Cloudflare Web Analytics (https://www.cloudflare.com/web-analytics/):
-       <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CLOUDFLARE_TOKEN"}'></script>
-       ===================================================================== -->
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,31 +50,31 @@
 
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #fafafa;
       --surface: #ffffff;
-      --surface-subtle: #f1f5f9;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0f4c81;
-      --accent-soft: #e0f2fe;
-      --accent-text: #075985;
-      --oa-bg: #dcfce7;
-      --oa-text: #166534;
+      --surface-subtle: #f4f4f5;
+      --text: #111111;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #111111;
+      --accent-soft: #f4f4f5;
+      --accent-text: #27272a;
+      --oa-bg: #18181b;
+      --oa-text: #fafafa;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b1120;
-        --surface: #111827;
-        --surface-subtle: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --border: #1f2937;
-        --accent: #38bdf8;
-        --accent-soft: #0c4a6e;
-        --accent-text: #bae6fd;
-        --oa-bg: #14532d;
-        --oa-text: #bbf7d0;
+        --bg: #09090b;
+        --surface: #111113;
+        --surface-subtle: #1c1c20;
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #fafafa;
+        --accent-soft: #27272a;
+        --accent-text: #e4e4e7;
+        --oa-bg: #fafafa;
+        --oa-text: #09090b;
       }
     }
     * { box-sizing: border-box; }
@@ -151,22 +139,22 @@
       border-color: var(--accent);
     }
     @media (prefers-color-scheme: dark) {
-      .pill-primary { color: #0b1120; }
+      .pill-primary { color: #09090b; }
     }
-    .pill-primary:hover { opacity: 0.92; color: #ffffff; }
+    .pill-primary:hover { opacity: 0.85; color: #ffffff; }
     @media (prefers-color-scheme: dark) {
-      .pill-primary:hover { color: #0b1120; }
+      .pill-primary:hover { color: #09090b; }
     }
 
     h2 {
       font-size: 1.25rem;
       margin: 34px 0 14px;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
     }
     .featured {
       background: var(--surface);
-      border: 2px solid var(--accent);
-      border-radius: 14px;
+      border: 1.5px solid var(--accent);
+      border-radius: 12px;
       padding: 24px 26px;
       margin-bottom: 24px;
     }
@@ -180,14 +168,16 @@
       display: inline-block;
       padding: 3px 10px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       background: var(--accent-soft);
       color: var(--accent-text);
+      border: 1px solid var(--border);
     }
     .badge-oa {
       background: var(--oa-bg);
       color: var(--oa-text);
+      border-color: transparent;
     }
     .paper-list {
       display: flex;
@@ -210,27 +200,36 @@
       text-decoration: none;
     }
     .paper h3 a:hover {
-      color: var(--accent);
       text-decoration: underline;
+      text-underline-offset: 3px;
     }
     .meta {
       color: var(--muted);
       font-size: 0.9rem;
       margin: 0 0 8px;
     }
+    .meta a {
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: var(--border);
+      text-underline-offset: 3px;
+    }
+    .meta a:hover { text-decoration-color: var(--text); }
     .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 14px;
       font-size: 0.88rem;
       margin-top: 8px;
     }
     .actions a {
-      color: var(--accent);
+      color: var(--text);
       font-weight: 600;
-      text-decoration: none;
+      text-decoration: underline;
+      text-decoration-color: var(--muted);
+      text-underline-offset: 3px;
     }
-    .actions a:hover { text-decoration: underline; }
+    .actions a:hover { text-decoration-color: var(--text); }
     footer {
       margin-top: 48px;
       padding-top: 18px;
@@ -251,9 +250,6 @@
       <div class="links">
         <a class="pill pill-primary" href="./physiological-relevance-brain-models/">Featured Paper Companion Page &rarr;</a>
         <a class="pill" href="https://orcid.org/0000-0002-0408-6759" target="_blank" rel="noopener">ORCID: 0000-0002-0408-6759</a>
-        <!-- Add your Google Scholar & LinkedIn URLs below when ready -->
-        <!-- <a class="pill" href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a> -->
-        <!-- <a class="pill" href="https://www.linkedin.com/in/YOUR_HANDLE" target="_blank" rel="noopener">LinkedIn</a> -->
       </div>
     </header>
 

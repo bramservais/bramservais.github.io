@@ -33,17 +33,6 @@
   <meta property="og:title" content="Physiological Relevance of Engineered Brain Models (Organoids, 2026 — Full Open-Access Text)">
   <meta property="og:description" content="Opinion by Bram Servais, David J. Collins &amp; David R. Nisbet arguing that physiological relevance in brain organoids and brain-on-a-chip systems should be defined relative to context of use rather than treated as a universal quality score.">
 
-  <!-- =====================================================================
-       TRAFFIC MONITORING (OPTIONAL — FREE, NO COOKIE BANNER NEEDED)
-       Uncomment ONE line below after creating your free account:
-
-       Option A — GoatCounter (https://www.goatcounter.com):
-       <script data-goatcounter="https://YOUR_SITE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-
-       Option B — Cloudflare Web Analytics (https://www.cloudflare.com/web-analytics/):
-       <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "YOUR_CLOUDFLARE_TOKEN"}'></script>
-       ===================================================================== -->
-
   <!-- Structured Data 1: ScholarlyArticle -->
   <script type="application/ld+json">
   {
@@ -189,43 +178,43 @@
 
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #fafafa;
       --surface: #ffffff;
-      --surface-subtle: #f1f5f9;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0f4c81;
-      --accent-soft: #e0f2fe;
-      --accent-text: #075985;
-      --oa-bg: #dcfce7;
-      --oa-text: #166534;
-      --warn-bg: #fef3c7;
-      --warn-text: #92400e;
-      --danger-bg: #fee2e2;
-      --danger-text: #991b1b;
-      --code-bg: #0f172a;
-      --code-text: #e2e8f0;
+      --surface-subtle: #f4f4f5;
+      --text: #111111;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --accent: #111111;
+      --accent-soft: #f4f4f5;
+      --accent-text: #27272a;
+      --oa-bg: #18181b;
+      --oa-text: #fafafa;
+      --warn-bg: #e4e4e7;
+      --warn-text: #18181b;
+      --danger-bg: #18181b;
+      --danger-text: #fafafa;
+      --code-bg: #18181b;
+      --code-text: #f4f4f5;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0b1120;
-        --surface: #111827;
-        --surface-subtle: #1e293b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --border: #1f2937;
-        --accent: #38bdf8;
-        --accent-soft: #0c4a6e;
-        --accent-text: #bae6fd;
-        --oa-bg: #14532d;
-        --oa-text: #bbf7d0;
-        --warn-bg: #451a03;
-        --warn-text: #fde68a;
-        --danger-bg: #450a0a;
-        --danger-text: #fecaca;
-        --code-bg: #020617;
-        --code-text: #e2e8f0;
+        --bg: #09090b;
+        --surface: #111113;
+        --surface-subtle: #1c1c20;
+        --text: #fafafa;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #fafafa;
+        --accent-soft: #27272a;
+        --accent-text: #e4e4e7;
+        --oa-bg: #fafafa;
+        --oa-text: #09090b;
+        --warn-bg: #27272a;
+        --warn-text: #fafafa;
+        --danger-bg: #fafafa;
+        --danger-text: #09090b;
+        --code-bg: #050507;
+        --code-text: #e4e4e7;
       }
     }
     * { box-sizing: border-box; }
@@ -248,8 +237,8 @@
       margin-bottom: 16px;
       color: var(--muted);
     }
-    .breadcrumb a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .breadcrumb a:hover { text-decoration: underline; }
+    .breadcrumb a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; font-weight: 500; }
+    .breadcrumb a:hover { text-decoration-color: var(--text); }
 
     .hero {
       background: var(--surface);
@@ -268,12 +257,13 @@
       display: inline-block;
       padding: 4px 11px;
       border-radius: 999px;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 600;
       background: var(--accent-soft);
       color: var(--accent-text);
+      border: 1px solid var(--border);
     }
-    .badge-oa { background: var(--oa-bg); color: var(--oa-text); }
+    .badge-oa { background: var(--oa-bg); color: var(--oa-text); border-color: transparent; }
     h1 {
       margin: 0 0 12px;
       font-size: 2rem;
@@ -322,9 +312,9 @@
       border-color: var(--accent);
       color: #ffffff;
     }
-    @media (prefers-color-scheme: dark) { .btn-primary { color: #0b1120; } }
-    .btn-primary:hover { opacity: 0.92; color: #ffffff; }
-    @media (prefers-color-scheme: dark) { .btn-primary:hover { color: #0b1120; } }
+    @media (prefers-color-scheme: dark) { .btn-primary { color: #09090b; } }
+    .btn-primary:hover { opacity: 0.85; color: #ffffff; }
+    @media (prefers-color-scheme: dark) { .btn-primary:hover { color: #09090b; } }
 
     .toc {
       background: var(--surface);
@@ -339,8 +329,8 @@
       font-size: 0.86rem;
     }
     .toc strong { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; }
-    .toc a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    .toc a:hover { text-decoration: underline; }
+    .toc a { color: var(--text); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; font-weight: 500; }
+    .toc a:hover { text-decoration-color: var(--text); }
 
     section.card {
       background: var(--surface);
@@ -365,11 +355,13 @@
     }
     .prose p:last-child { margin-bottom: 0; }
     .cite-link {
-      color: var(--accent);
-      text-decoration: none;
+      color: var(--text);
+      text-decoration: underline;
+      text-decoration-color: var(--muted);
+      text-underline-offset: 2px;
       font-weight: 500;
     }
-    .cite-link:hover { text-decoration: underline; }
+    .cite-link:hover { text-decoration-color: var(--text); }
 
     .tldr {
       background: var(--surface-subtle);
@@ -724,8 +716,8 @@
                   </marker>
                 </defs>
                 <!-- Top question callouts -->
-                <text x="195" y="20" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">How to compare animals and tissue models?</text>
-                <text x="615" y="20" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">What level of molecular detail is enough?</text>
+                <text x="195" y="20" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--text)">How to compare animals and tissue models?</text>
+                <text x="615" y="20" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--text)">What level of molecular detail is enough?</text>
 
                 <!-- Left boxes -->
                 <rect x="16" y="38" width="175" height="48" rx="6" fill="var(--surface-subtle)" stroke="var(--border)" stroke-width="1.5"/>
@@ -735,7 +727,7 @@
                 <text x="169" y="151" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text)">Animal-derived models</text>
 
                 <!-- Center box -->
-                <rect x="305" y="42" width="210" height="122" rx="10" fill="var(--oa-bg)" stroke="var(--oa-text)" stroke-width="1.5"/>
+                <rect x="305" y="42" width="210" height="122" rx="10" fill="var(--oa-bg)" stroke="var(--accent)" stroke-width="1.5"/>
                 <text x="410" y="96" text-anchor="middle" font-size="16" font-weight="700" fill="var(--oa-text)">Physiologically</text>
                 <text x="410" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="var(--oa-text)">relevant model ?</text>
 

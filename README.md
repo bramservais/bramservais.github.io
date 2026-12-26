@@ -1,38 +1,19 @@
-# Bram Servais — Academic Website & Paper Companion Pages
+# Bram Servais — Academic Website
 
-Live site: **https://bramservais.github.io/**
+**Live website:** https://bramservais.github.io/
 
-Featuring the full open-access text (CC-BY 4.0) and structured companion page for:
+PhD Researcher in the Department of Biomedical Engineering & The Graeme Clark Institute, The University of Melbourne.  
+**ORCID:** https://orcid.org/0000-0002-0408-6759
 
-> **Servais, B., Collins, D. J., & Nisbet, D. R. (2026).** *Physiological Relevance of Engineered Brain Models.* Organoids, 5(3), 25. https://doi.org/10.3390/organoids5030025
+## Featured Open-Access Paper
 
----
+- **Physiological Relevance of Engineered Brain Models** — B. Servais, D. J. Collins, D. R. Nisbet, *Organoids* **2026**, 5(3), 25.  
+  - Full Open-Access Text & Companion Guide (CC-BY 4.0): https://bramservais.github.io/physiological-relevance-brain-models/  
+  - Publisher Version of Record: https://doi.org/10.3390/organoids5030025
 
-## Uploading Updates on GitHub (No Terminal Needed)
+## Selected Publications
 
-1. Open your repository: `https://github.com/bramservais/bramservais.github.io`
-2. Click **Add file → Upload files** (or **"uploading an existing file"** on an empty repo).
-3. Drag and drop the files/folders inside `academic-site/` onto the browser window and click **Commit changes**.
-4. Wait ~60 seconds, then open:
-   - Homepage: `https://bramservais.github.io/`
-   - *Organoids* (2026) Full Text & Companion Page: `https://bramservais.github.io/physiological-relevance-brain-models/`
-
----
-
-## Adding Your CC-BY Figures Later (Optional)
-
-Because *Organoids* (MDPI) is published under **CC-BY 4.0**, you can legally include your own published figures directly on the companion page:
-1. Create an `images/` folder inside `physiological-relevance-brain-models/` and save e.g. `figure1.png`.
-2. Add a `<figure>` block in `physiological-relevance-brain-models/index.html` with a clear `alt="..."` description and `<figcaption>` citing `Servais et al., Organoids 2026 (CC-BY 4.0)`.
-
----
-
-## Turning On Free Traffic Monitoring (Optional)
-
-Both `index.html` and `physiological-relevance-brain-models/index.html` already contain a commented-out `TRAFFIC MONITORING` block inside `<head>`:
-
-- **GoatCounter** (recommended for academics — free, privacy-first, no cookie popup, shows `chatgpt.com`, `perplexity.ai`, `scholar.google.com` referrers):
-  1. Sign up free at https://www.goatcounter.com (pick a short code like `bramservais`).
-  2. Uncomment the GoatCounter `<script>` line in both HTML files and replace `YOUR_SITE` with your code.
-- **Google Search Console** (https://search.google.com/search-console) & **Bing Webmaster Tools** (https://www.bing.com/webmasters):
-  - Add `https://bramservais.github.io/` and submit `sitemap.xml`. Bing directly feeds ChatGPT Search!
+- Servais, B., Nisbet, D. R., & Collins, D. J. (2026). Castable 3D monolithic microfluidic devices. *Lab on a Chip*. https://doi.org/10.1039/d5lc00950b
+- Kagan, B. J., …, Servais, B., …, & Kerlero de Rosbo, N. (2025). Harnessing Intelligence from Brain Cells In Vitro. *The Neuroscientist*. https://doi.org/10.1177/10738584251321438
+- Weerasinghe, G., Servais, B., Heath, D. E., Martin, S. T., & Collins, D. J. (2025). Improved acoustic holograms using simulated annealing. *Biomicrofluidics*, 19(2), 024105. https://doi.org/10.1063/5.0258632
+- Servais, B., Mahmoudi, N., Gautam, V., Tong, W., Ibbotson, M. R., Nisbet, D. R., & Collins, D. J. (2024). Engineering brain-on-a-chip platforms. *Nature Reviews Bioengineering*, 2(8), 691–709. https://doi.org/10.1038/s44222-024-00184-3
