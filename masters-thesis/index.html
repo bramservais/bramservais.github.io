@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening — Bram Servais (Master’s Thesis, 2020)</title>
+  <meta name="description" content="Master of Science thesis by Bram Servais (KU Leuven / ETH Zürich, June 2020): Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening.">
+  <meta name="keywords" content="acute lymphoblastic leukaemia, ALL, hepatocytes, mesenchymal stromal cells, microfluidics, organ-on-a-chip, personalised drug screening, CYP3A4, Design of Experiments, KU Leuven, ETH Zurich">
+  <link rel="stylesheet" href="../style.css?v=2">
+  <script src="../theme.js"></script>
+
+  <meta name="citation_title" content="Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening">
+  <meta name="citation_author" content="Servais, Bram">
+  <meta name="citation_dissertation_institution" content="KU Leuven; ETH Zürich">
+  <meta name="citation_publication_date" content="2020/06">
+  <meta name="citation_language" content="en">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://bramservais.github.io/masters-thesis/">
+  <meta property="og:title" content="Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening (Master’s Thesis, 2020)">
+  <meta property="og:description" content="Master of Science in Bioscience Engineering thesis by Bram Servais, supervised by Prof. Jeroen Lammertyn (KU Leuven) and Prof. Andreas Hierlemann (ETH Zürich).">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Thesis",
+    "name": "Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening",
+    "alternateName": "Co-cultivering van acute lymfatische leukemie en hepatocyten voor gepersonaliseerde medicijnkeuze",
+    "author": {
+      "@type": "Person",
+      "name": "Bram Servais",
+      "identifier": "https://orcid.org/0000-0002-0408-6759"
+    },
+    "datePublished": "2020-06",
+    "inSupportOf": "Master of Science in de bio-ingenieurswetenschappen: biosysteemtechniek",
+    "sourceOrganization": [
+      { "@type": "Organization", "name": "KU Leuven, Faculty of Bioscience Engineering, Department of Biosystems" },
+      { "@type": "Organization", "name": "ETH Zürich, Department of Biosystems Science and Engineering" }
+    ],
+    "url": "https://bramservais.github.io/masters-thesis/",
+    "isAccessibleForFree": true,
+    "inLanguage": ["en", "nl"]
+  }
+  </script>
+  <script data-goatcounter="https://bramservais.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="site-nav-inner">
+      <a class="site-brand" href="../">Bram Servais</a>
+      <ul class="nav-links">
+        <li><a href="../">about</a></li>
+        <li><a href="../papers/" aria-current="page">papers</a></li>
+        <li><a href="../writing/">writing</a></li>
+        <li>
+          <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/>
+            </svg>
+            <span class="theme-label">Theme</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="container-narrow">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../papers/">&larr; Papers</a> / Master’s Thesis (2020)
+    </nav>
+
+    <article>
+      <header class="paper-header">
+        <h1>Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening</h1>
+        <p class="journal-line"><em>Co-cultivering van acute lymfatische leukemie en hepatocyten voor gepersonaliseerde medicijnkeuze</em></p>
+        <p class="authors">
+          <a href="https://orcid.org/0000-0002-0408-6759" target="_blank" rel="noopener"><strong>Bram Servais</strong></a>
+        </p>
+        <ol class="affiliations">
+          <li>Faculty of Bioscience Engineering, Department of Biosystems (Mechatronics, Biostatistics and Sensors), KU Leuven — Promoter: Prof. Jeroen Lammertyn</li>
+          <li>Department of Biosystems Science and Engineering (D-BSSE), ETH Zürich — Promoter: Prof. Andreas Hierlemann</li>
+        </ol>
+        <p class="journal-line">
+          Master of Science in Bioscience Engineering: Biosystems Engineering · June 2020 · 105 pages
+        </p>
+        <div class="inline-links">
+          <button class="link-btn" type="button" onclick="copyBibtex(this)">Copy BibTeX</button>
+        </div>
+      </header>
+
+      <section class="paper-section" id="scientific-abstract">
+        <h2>Scientific abstract</h2>
+        <p>
+          Acute lymphoblastic leukaemia (ALL) is one of the most common paediatric cancers. The overall 5-year survival rate has risen to 90% over the last decades. Nevertheless, due to the complexity and diversity of different subtypes in ALL, choosing an appropriate treatment is not evident. In recent years, patient-derived xenografts (PDX) of ALL cells have become a more readily available and representative source of patient cells. Consequently, these PDX-ALL cells have been used for personalized drug screening in well plates with some patients being treated successfully. However, they require being co-cultured with bone marrow mesenchymal stromal cells (MSC) to survive <em>in vitro</em>. Although this approach was a great step forward in personalized treatment, the current protocols do not recapitulate (1) <em>in vivo</em> flow conditions found in the bone marrow and blood, as the ALL cells sediment in wells onto the MSC monolayer, and (2) human drug metabolism.
+        </p>
+        <p>
+          However, by co-culturing human hepatocyte and MSC spheroids on microfluidic chips, some of these challenges can be overcome. On the other hand, although they sustain PDX-ALL cells, these MSCs can negatively influence the metabolizing capabilities of the hepatocytes. Therefore, another route is culturing PDX-ALL cells with a complex cocktail of cytokines that mimic MSC signalling, but do not contain down-regulators of the hepatocyte cytochrome P450 (CYP) system, such as IL-6.
+        </p>
+        <p>
+          For the first strategy, MSC spheroid production was optimized and some initial co-culture experiments with hepatocyte spheroids conducted on-chip. Critical levels of IL-6 could be avoided by limiting the number of spheroids used. For the second strategy, to be able to mimic MSCs, a black-box approach was applied. Through the Design of Experiments, a series of complex cytokine and serum substitute cocktails was tested on three patient samples. As the viability of all samples improved, this proof of concept showed potential for further investigation.
+        </p>
+        <p>
+          In summary, some preliminary experiments were performed to investigate the co-culture of MSC and hepatocyte spheroids on a microfluidic chip or if MSCs could be replaced with an optimized medium. This, to implement a more physiologically relevant model with flow and drug metabolism, could improve current drug screening protocols and make personalized treatment selection more robust.
+        </p>
+      </section>
+
+      <section class="paper-section" id="wetenschappelijke-abstract" lang="nl">
+        <h2>Wetenschappelijke abstract</h2>
+        <p>
+          Acute lymfoblasmatische leukemie (ALL) is één van de meest voorkomende kankers bij kinderen. De algemene overlevingskans binnen de 5 jaar is gestegen naar 90% in de laatste decennia. Toch is het vinden van een geschikte behandeling niet voor de hand liggend, aangezien ALL een zeer heterogene ziekte is met veel subtypes. Tijdens de laatste jaren, zijn patiënt-specifieke xenotransplaten (PDX) beschikbaar geworden als representatieve bron van patiënt-eigen cellen. Bijgevolg kunnen patiënt-specifieke medicijnkeuzes gemaakt worden in multititerplaatculturen die reeds geleid hebben tot succesvolle behandeling van sommige patiënten. Om deze PDX-cellen te laten overleven <em>in vitro</em>, dienen zij gecocultiveerd te worden met mesenchymatische stamcellen van het beenmerg (MSC). Ook al is deze aanpak een grote vooruitgang, toch kunnen huidige protocollen (1) het <em>in vivo</em> rondvloeien van deze cellen in het beenmerg en het bloed niet weergeven, aangezien de cellen sedimenteren op de laag beenmergcellen, (2) alsook niet de verwerking van medicijnen doorheen het lichaam.
+        </p>
+        <p>
+          Door het cocultiveren van hepatocyten en MSCs sferoïden op een microfluidische chip, kunnen deze uitdagingen overwonnen worden. MSCs zijn cruciaal voor PDX-ALL-cellen, maar hebben mogelijk een negatieve invloed op hepatocyten. Om deze reden werd ook het gebruik van cocktails van signaalmoleculen, zonder hepatocyt cytochroom P450 inhibitoren zoals IL-6, ter vervanging van MSCs overwogen.
+        </p>
+        <p>
+          In het eerste geval, werd de 3D cultuur van MSCs geoptimaliseerd en enkele experimenten op een chip met hepatocyt-MSC-culturen uitgevoerd. Door minder MSCs te cultiveren, konden kritische niveaus van IL-6 vermeden worden. In het tweede geval, werd via statistische onderzoeksplanning een black-box aanpak uitgestippeld om MSCs te kunnen nabootsen met signaalmoleculen. Na het testen op drie verschillende patiëntstalen, werd een vooruitgang van de <em>in vitro</em> cultuur vastgesteld en dus het potentieel van de methode aangetoond.
+        </p>
+        <p>
+          Samengevat, initiële experimenten werden uitgevoerd om te bepalen of MSCs en hepatocyten op een chip gecultiveerd kunnen worden, alsook naar een vervanging van MSCs gezocht. Dit alles met oog op het maken van een fysiologisch relevant model dat huidige patiënt-specifieke medicijnkeuzes meer robuust moet maken.
+        </p>
+      </section>
+
+      <section class="paper-section" id="popular-abstract">
+        <h2>Popular abstract</h2>
+        <p>
+          Every leukaemia patient is unique and sadly, so is their leukaemia. Over the last few decades, treatments have successfully been found. For example, B-cell acute lymphoblastic leukaemia is the most common cancer in children but has now a 90% survival rate. Nevertheless, few new effective treatments were found for a few subtypes as well as adults or infants. Existing treatments are very aggressive and have a lot of possible side-effects such as vomiting, hair loss… and even infertility.
+        </p>
+        <p>
+          Therefore, clinics and pharmaceutical companies have investigated personalized drug screening. Medical researchers put leukaemic blood cells of the patient in a static reservoir with different drugs. Moreover, they must add a crucial bone marrow cell-type as well to keep the patient cells alive enough to see drug effects. While fast, this method cannot really simulate the dynamic environment of a blood cancer in our body and can thus give unrepresentative results.
+        </p>
+        <p>
+          With new technology, using disposable microfluidic devices, the opportunity of creating more realistic conditions for free-flowing leukaemia cells is on the horizon. As they are small and customizable, they can be used for large scale studies and allow multiple organs to be represented in the same device. Adding liver cells can give valuable information to physicians such as which drug by-products are formed, the amount of time that the drug can stay in the blood and how this affects leukemic cells.
+        </p>
+        <p>
+          All of this is why I looked into culturing liver cells and leukaemia cells on a microfluidic device. Specifically, I looked at what the problems could be when putting bone marrow cells and liver cells in close contact with each other and how to keep both functional. In addition, I looked at how we could optimize culture conditions so we might not need those bone marrow cells in the device anymore. Thus, preventing accidental selection of drugs that affect the bone marrow instead of the leukaemic cells directly. This last part normally requires testing dozens of combinations of supplements and signalling molecules. However, by choosing the different conditions cleverly and with the help of statistics, the amount of work could greatly be reduced.
+        </p>
+        <p>
+          While the road is still long, optimizing the conditions of cells in these devices can lead to more realistic drug screening and in the end better treatment outcomes.
+        </p>
+      </section>
+
+      <section class="paper-section" id="populariserende-abstract" lang="nl">
+        <h2>Populariserende abstract</h2>
+        <p>
+          Elke leukemiepatiënt is uniek en zo ook zijn aandoening. Tijdens de laatste decennia, zijn verschillende succesvolle behandelingen ontdekt. Bijvoorbeeld, B-cel acute lymfatische leukemie is één van de meest voorkomende kinderkankers, maar heeft nu een overlevingskans van 90%. Helaas zijn er weinig nieuwe behandelmethoden bijgekomen voor enkele specifieke subtypes, alsook weinig voor baby’s en volwassenen. Bestaande behandelingen zijn zeer agressief en hebben ook veel mogelijke bijwerkingen zoals braken, het verliezen van haar… en zelfs infertiliteit.
+        </p>
+        <p>
+          Daarom onderzoeken heel wat artsen en farmaceutische bedrijven het personaliseren van behandelingen. Specialisten brengen leukemiecellen van de patiënten in contact met verschillende medicijnen in een statisch reservoir. Daarbij moeten zij ook beenmergcellen toevoegen om de leukemiecellen in leven te houden buiten het lichaam. Ook al is de methode snel, het kan niet de dynamische situatie van een bloedkanker in het lichaam weergeven en dus niet-representatieve resultaten geven.
+        </p>
+        <p>
+          Met nieuwe technologie, gebaseerd op wegwerpbare microfluidische apparaatjes, kan er een meer realistische omgeving aan bewegende cellen gegeven worden. Aangezien deze klein en aanpasbaar zijn, kunnen ze gebruikt worden in grootschalige onderzoeken en alsook om meerdere orgaanmodellen op één chip te plaatsen. Door het toevoegen van levercellen wordt informatie omtrent de vorming van bijproducten, de verblijftijd van het medicijn in het bloed en het effect op leukemiecellen verkregen.
+        </p>
+        <p>
+          Dit alles is waarom ik gekeken heb naar het samenbrengen van leukemiecellen en levercellen op een microfluidisch apparaat. Specifiek heb ik gekeken naar welke problemen ontstaan als beenmergcellen en levercellen dicht bij elkaar komen en hoe beiden functioneel te houden. Daarbovenop heb ik gekeken naar hoe de beenmergcellen vervangen kunnen worden. Daardoor wordt de kans geminimaliseerd dat medicijnen gekozen worden die het beenmerg schaden i.p.v. direct de leukemiecellen. Aangezien dit de optimalisatie van een zeer complexe cocktail vereist, heb ik gebruik gemaakt van moderne statistische technieken om deze zoektocht te vereenvoudigen.
+        </p>
+        <p>
+          Ook al is er nog veel werk voor de boeg, toch kan het optimaliseren van de condities van leukemiecellen in microfluidische apparaatjes leiden tot realistische medicijnkeuzes en uiteindelijk een beter behandeling van patiënten.
+        </p>
+      </section>
+
+      <section class="paper-section" id="contents">
+        <h2>Contents</h2>
+        <ol class="ref-list">
+          <li>Introduction</li>
+          <li>Background — Microphysiological Systems, Acute lymphoblastic leukaemia, B-ALL Microenvironment, Drug metabolism, State-of-the-Art</li>
+          <li>Materials and Methods — Cell types (HAL-01, hLiMTs, MSCs, PDX ALL), Biochemical assays &amp; staining, Microfluidic chip handling, Image analysis, Experimental design</li>
+          <li>Feeder-Free culture — Resazurin optimization, HAL-01 trial, PDX cytokine screening &amp; statistical modelling, hLiMT effects</li>
+          <li>Feeder-separated culture — MSC spheroid formation &amp; medium optimization, hLiMT and MSC co-culture under perfusion, 2D comparison</li>
+          <li>Conclusion and future prospects</li>
+          <li>Bibliography &amp; Appendices 01–05</li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer site-footer-narrow">
+    Master’s thesis submitted June 2020 at KU Leuven (Faculty of Bioscience Engineering) in collaboration with ETH Zürich (D-BSSE).<br>
+    <a href="../papers/">&larr; Back to Papers</a>
+  </footer>
+
+  <script>
+    function copyBibtex(btn) {
+      var bib = "@mastersthesis{servais2020coculture,\n  author  = {Servais, Bram},\n  title   = {Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening},\n  school  = {KU Leuven and ETH Z{\\\"u}rich},\n  year    = {2020},\n  month   = jun\n}";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(bib).then(function() {
+          btn.textContent = "Copied BibTeX";
+          setTimeout(function() { btn.textContent = "Copy BibTeX"; }, 1800);
+        });
+      }
+    }
+  </script>
+</body>
+</html>
