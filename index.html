@@ -10,6 +10,7 @@
   <meta property="og:url" content="https://bramservais.github.io/">
   <meta property="og:title" content="Bram Servais — Biomedical Engineering">
   <meta property="og:description" content="Research overview and publications of Bram Servais, Department of Biomedical Engineering, The University of Melbourne.">
+  <link rel="stylesheet" href="./style.css">
 
   <script type="application/ld+json">
   {
@@ -48,131 +49,6 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #fafafa;
-      --text: #111111;
-      --muted: #52525b;
-      --border: #e4e4e7;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #09090b;
-        --text: #fafafa;
-        --muted: #a1a1aa;
-        --border: #27272a;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      font-size: 16px;
-    }
-    .container {
-      max-width: 740px;
-      margin: 0 auto;
-      padding: 64px 24px 88px;
-    }
-    header {
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 1.9rem;
-      font-weight: 600;
-      letter-spacing: -0.025em;
-      line-height: 1.2;
-    }
-    .affiliation {
-      margin: 0 0 18px;
-      color: var(--muted);
-      font-size: 0.96rem;
-    }
-    .bio {
-      margin: 0 0 18px;
-      color: var(--text);
-      max-width: 64ch;
-    }
-    .profile-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-size: 0.92rem;
-    }
-    a {
-      color: var(--text);
-      text-decoration: underline;
-      text-decoration-color: var(--border);
-      text-underline-offset: 3px;
-    }
-    a:hover {
-      text-decoration-color: var(--text);
-    }
-
-    section {
-      margin-top: 40px;
-    }
-    h2 {
-      margin: 0 0 18px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-    }
-    .pub-list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-    .pub-item {
-      padding: 14px 0;
-      border-top: 1px solid var(--border);
-    }
-    .pub-item:first-child {
-      border-top: none;
-      padding-top: 0;
-    }
-    .pub-title {
-      margin: 0 0 4px;
-      font-size: 1rem;
-      font-weight: 600;
-      line-height: 1.4;
-    }
-    .pub-title a {
-      text-decoration: none;
-    }
-    .pub-title a:hover {
-      text-decoration: underline;
-      text-decoration-color: var(--text);
-    }
-    .pub-meta {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.9rem;
-      line-height: 1.5;
-    }
-    .pub-links {
-      margin: 6px 0 0;
-      font-size: 0.86rem;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-    footer {
-      margin-top: 56px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-  </style>
   <script data-goatcounter="https://bramservais.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -183,7 +59,7 @@
       <p class="bio">
         My research focuses on engineered human brain models, brain-on-a-chip microphysiological platforms, monolithic microfluidic fabrication, and frameworks for evaluating physiological relevance across neuroscience and bioengineering.
       </p>
-      <nav class="profile-links" aria-label="Profile links">
+      <nav class="inline-links" aria-label="Profile links">
         <a href="https://orcid.org/0000-0002-0408-6759" target="_blank" rel="noopener">ORCID</a>
         <a href="mailto:bservais@student.unimelb.edu.au">Email</a>
         <a href="https://github.com/bramservais" target="_blank" rel="noopener">GitHub</a>
@@ -191,7 +67,7 @@
     </header>
 
     <main>
-      <section aria-labelledby="publications-heading">
+      <section class="home-section" aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications</h2>
         <ul class="pub-list">
 
@@ -242,7 +118,7 @@
         </ul>
       </section>
 
-      <section aria-labelledby="writing-heading">
+      <section class="home-section" aria-labelledby="writing-heading">
         <h2 id="writing-heading">Commentary &amp; Public Writing</h2>
         <ul class="pub-list">
 
