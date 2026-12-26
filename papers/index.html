@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Papers — Bram Servais</title>
-  <meta name="description" content="Peer-reviewed publications of Bram Servais on brain-on-a-chip platforms, engineered brain models, organoid intelligence, and microfluidics.">
-  <link rel="stylesheet" href="../style.css?v=2">
+  <meta name="description" content="Peer-reviewed publications, reviews, essays, and thesis of Bram Servais on brain-on-a-chip platforms, engineered brain models, organoid intelligence, and microfluidics.">
+  <link rel="stylesheet" href="../style.css?v=3">
   <script src="../theme.js"></script>
   <script data-goatcounter="https://bramservais.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -35,37 +35,67 @@
   <main id="main" class="container">
     <header class="page-header">
       <h1>Papers</h1>
-      <p>Peer-reviewed journal articles and reviews.</p>
+      <p>Publications by category in reverse chronological order.</p>
+      <div class="type-filters" role="group" aria-label="Filter publications by category">
+        <button class="type-filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="type-filter-btn" type="button" data-filter="journal" aria-pressed="false">
+          <span class="type-dot type-dot-journal" aria-hidden="true"></span>Journal
+        </button>
+        <button class="type-filter-btn" type="button" data-filter="review" aria-pressed="false">
+          <span class="type-dot type-dot-review" aria-hidden="true"></span>Review
+        </button>
+        <button class="type-filter-btn" type="button" data-filter="essay" aria-pressed="false">
+          <span class="type-dot type-dot-essay" aria-hidden="true"></span>Essay
+        </button>
+        <button class="type-filter-btn" type="button" data-filter="thesis" aria-pressed="false">
+          <span class="type-dot type-dot-thesis" aria-hidden="true"></span>Thesis
+        </button>
+      </div>
     </header>
 
     <section class="year-group" aria-labelledby="year-2026">
       <h2 id="year-2026" class="year-heading">2026</h2>
       <ul class="pub-list">
-        <li class="pub-item">
-          <p class="pub-title"><a href="../ethics-of-commercial-living-computation/">The ethics of commercial living computation</a></p>
-          <p class="pub-meta"><strong>Bram Servais</strong> · <em>The Biochemist</em> 48(6), BIO2026259 (2026)</p>
-          <p class="pub-links">
-            <a href="../ethics-of-commercial-living-computation/">Full text</a>
-            <a href="https://doi.org/10.1042/bio2026259" target="_blank" rel="noopener">DOI</a>
-            <a href="https://portlandpress.com/biochemist/article/48/6/BIO2026259/238485/The-ethics-of-commercial-living-computation" target="_blank" rel="noopener">Portland Press</a>
-          </p>
+        <li class="pub-item" data-type="essay">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-essay" aria-hidden="true"></span>Essay</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../ethics-of-commercial-living-computation/">The ethics of commercial living computation</a></p>
+              <p class="pub-meta"><strong>Bram Servais</strong> · <em>The Biochemist</em> 48(6), BIO2026259 (2026)</p>
+              <p class="pub-links">
+                <a href="../ethics-of-commercial-living-computation/">Full text</a>
+                <a href="https://doi.org/10.1042/bio2026259" target="_blank" rel="noopener">DOI</a>
+                <a href="https://portlandpress.com/biochemist/article/48/6/BIO2026259/238485/The-ethics-of-commercial-living-computation" target="_blank" rel="noopener">Portland Press</a>
+              </p>
+            </div>
+          </div>
         </li>
-        <li class="pub-item">
-          <p class="pub-title"><a href="../physiological-relevance-brain-models/">Physiological Relevance of Engineered Brain Models</a></p>
-          <p class="pub-meta"><strong>Bram Servais</strong>, David J. Collins, David R. Nisbet · <em>Organoids</em> 5(3), 25 (2026)</p>
-          <p class="pub-links">
-            <a href="../physiological-relevance-brain-models/">Full text</a>
-            <a href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">DOI</a>
-            <a href="https://www.mdpi.com/2674-1172/5/3/25/pdf?version=1785925727" target="_blank" rel="noopener">PDF</a>
-          </p>
+        <li class="pub-item" data-type="review">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-review" aria-hidden="true"></span>Review</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../physiological-relevance-brain-models/">Physiological Relevance of Engineered Brain Models</a></p>
+              <p class="pub-meta"><strong>Bram Servais</strong>, David J. Collins, David R. Nisbet · <em>Organoids</em> 5(3), 25 (2026)</p>
+              <p class="pub-links">
+                <a href="../physiological-relevance-brain-models/">Full text</a>
+                <a href="https://doi.org/10.3390/organoids5030025" target="_blank" rel="noopener">DOI</a>
+                <a href="https://www.mdpi.com/2674-1172/5/3/25/pdf?version=1785925727" target="_blank" rel="noopener">PDF</a>
+              </p>
+            </div>
+          </div>
         </li>
-        <li class="pub-item">
-          <p class="pub-title"><a href="../castable-3d-monolithic-microfluidics/">Castable 3D monolithic microfluidic devices</a></p>
-          <p class="pub-meta"><strong>Bram Servais</strong>, David R. Nisbet, David J. Collins · <em>Lab on a Chip</em> (2026)</p>
-          <p class="pub-links">
-            <a href="../castable-3d-monolithic-microfluidics/">Overview</a>
-            <a href="https://doi.org/10.1039/d5lc00950b" target="_blank" rel="noopener">DOI</a>
-          </p>
+        <li class="pub-item" data-type="journal">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-journal" aria-hidden="true"></span>Journal</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../castable-3d-monolithic-microfluidics/">Castable 3D monolithic microfluidic devices</a></p>
+              <p class="pub-meta"><strong>Bram Servais</strong>, David R. Nisbet, David J. Collins · <em>Lab on a Chip</em> (2026)</p>
+              <p class="pub-links">
+                <a href="../castable-3d-monolithic-microfluidics/">Overview</a>
+                <a href="https://doi.org/10.1039/d5lc00950b" target="_blank" rel="noopener">DOI</a>
+              </p>
+            </div>
+          </div>
         </li>
       </ul>
     </section>
@@ -73,21 +103,31 @@
     <section class="year-group" aria-labelledby="year-2025">
       <h2 id="year-2025" class="year-heading">2025</h2>
       <ul class="pub-list">
-        <li class="pub-item">
-          <p class="pub-title"><a href="../harnessing-intelligence-brain-cells-in-vitro/">Harnessing Intelligence from Brain Cells In Vitro</a></p>
-          <p class="pub-meta">Brett J. Kagan, Forough Habibollahi, Brad Watmuff, Azin Azadi, Finn Doensen, Alon Loeffler, Seung Hoon Byun, <strong>Bram Servais</strong>, Candice Desouza, Kwaku Dad Abu-Bonsrah, Nicole Kerlero de Rosbo · <em>The Neuroscientist</em> 31(5), 536–555 (2025)</p>
-          <p class="pub-links">
-            <a href="../harnessing-intelligence-brain-cells-in-vitro/">Full text</a>
-            <a href="https://doi.org/10.1177/10738584251321438" target="_blank" rel="noopener">DOI</a>
-            <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12426333/" target="_blank" rel="noopener">PMC</a>
-          </p>
+        <li class="pub-item" data-type="review">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-review" aria-hidden="true"></span>Review</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../harnessing-intelligence-brain-cells-in-vitro/">Harnessing Intelligence from Brain Cells In Vitro</a></p>
+              <p class="pub-meta">Brett J. Kagan, Forough Habibollahi, Brad Watmuff, Azin Azadi, Finn Doensen, Alon Loeffler, Seung Hoon Byun, <strong>Bram Servais</strong>, Candice Desouza, Kwaku Dad Abu-Bonsrah, Nicole Kerlero de Rosbo · <em>The Neuroscientist</em> 31(5), 536–555 (2025)</p>
+              <p class="pub-links">
+                <a href="../harnessing-intelligence-brain-cells-in-vitro/">Full text</a>
+                <a href="https://doi.org/10.1177/10738584251321438" target="_blank" rel="noopener">DOI</a>
+                <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12426333/" target="_blank" rel="noopener">PMC</a>
+              </p>
+            </div>
+          </div>
         </li>
-        <li class="pub-item">
-          <p class="pub-title"><a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">Improved acoustic holograms using simulated annealing</a></p>
-          <p class="pub-meta">Gagana Weerasinghe, <strong>Bram Servais</strong>, Daniel E. Heath, Samuel T. Martin, David J. Collins · <em>Biomicrofluidics</em> 19(2), 024105 (2025)</p>
-          <p class="pub-links">
-            <a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">DOI</a>
-          </p>
+        <li class="pub-item" data-type="journal">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-journal" aria-hidden="true"></span>Journal</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">Improved acoustic holograms using simulated annealing</a></p>
+              <p class="pub-meta">Gagana Weerasinghe, <strong>Bram Servais</strong>, Daniel E. Heath, Samuel T. Martin, David J. Collins · <em>Biomicrofluidics</em> 19(2), 024105 (2025)</p>
+              <p class="pub-links">
+                <a href="https://doi.org/10.1063/5.0258632" target="_blank" rel="noopener">DOI</a>
+              </p>
+            </div>
+          </div>
         </li>
       </ul>
     </section>
@@ -95,13 +135,18 @@
     <section class="year-group" aria-labelledby="year-2024">
       <h2 id="year-2024" class="year-heading">2024</h2>
       <ul class="pub-list">
-        <li class="pub-item">
-          <p class="pub-title"><a href="../engineering-brain-on-a-chip-platforms/">Engineering brain-on-a-chip platforms</a></p>
-          <p class="pub-meta"><strong>Bram Servais</strong>, Negar Mahmoudi, Vini Gautam, Wei Tong, Michael R. Ibbotson, David R. Nisbet, David J. Collins · <em>Nature Reviews Bioengineering</em> 2(8), 691–709 (2024)</p>
-          <p class="pub-links">
-            <a href="../engineering-brain-on-a-chip-platforms/">Overview</a>
-            <a href="https://doi.org/10.1038/s44222-024-00184-3" target="_blank" rel="noopener">DOI</a>
-          </p>
+        <li class="pub-item" data-type="review">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-review" aria-hidden="true"></span>Review</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../engineering-brain-on-a-chip-platforms/">Engineering brain-on-a-chip platforms</a></p>
+              <p class="pub-meta"><strong>Bram Servais</strong>, Negar Mahmoudi, Vini Gautam, Wei Tong, Michael R. Ibbotson, David R. Nisbet, David J. Collins · <em>Nature Reviews Bioengineering</em> 2(8), 691–709 (2024)</p>
+              <p class="pub-links">
+                <a href="../engineering-brain-on-a-chip-platforms/">Overview</a>
+                <a href="https://doi.org/10.1038/s44222-024-00184-3" target="_blank" rel="noopener">DOI</a>
+              </p>
+            </div>
+          </div>
         </li>
       </ul>
     </section>
@@ -109,15 +154,41 @@
     <section class="year-group" aria-labelledby="year-2020">
       <h2 id="year-2020" class="year-heading">2020</h2>
       <ul class="pub-list">
-        <li class="pub-item">
-          <p class="pub-title"><a href="../masters-thesis/">Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening</a></p>
-          <p class="pub-meta"><strong>Bram Servais</strong> · Master’s Thesis, KU Leuven &amp; ETH Zürich (2020)</p>
-          <p class="pub-links">
-            <a href="../masters-thesis/">Full text</a>
-          </p>
+        <li class="pub-item" data-type="thesis">
+          <div class="pub-row">
+            <span class="pub-type"><span class="type-dot type-dot-thesis" aria-hidden="true"></span>Thesis</span>
+            <div class="pub-body">
+              <p class="pub-title"><a href="../masters-thesis/">Co-culture of acute lymphoblastic leukaemia and hepatocytes for personalised drug screening</a></p>
+              <p class="pub-meta"><strong>Bram Servais</strong> · Master’s Thesis, KU Leuven &amp; ETH Zürich (2020)</p>
+              <p class="pub-links">
+                <a href="../masters-thesis/">Full text</a>
+              </p>
+            </div>
+          </div>
         </li>
       </ul>
     </section>
   </main>
+
+  <script>
+    (function () {
+      var btns = document.querySelectorAll(".type-filter-btn");
+      var items = document.querySelectorAll(".pub-item[data-type]");
+      var groups = document.querySelectorAll(".year-group");
+      btns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var f = btn.getAttribute("data-filter");
+          btns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+          items.forEach(function (it) {
+            it.hidden = f !== "all" && it.getAttribute("data-type") !== f;
+          });
+          groups.forEach(function (g) {
+            var visible = g.querySelectorAll(".pub-item:not([hidden])").length;
+            g.hidden = visible === 0;
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

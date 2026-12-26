@@ -531,3 +531,111 @@ figcaption strong {
 .site-footer-narrow {
   max-width: 740px;
 }
+
+/* Color-coded publication type dots, filter bar & two-column rows
+   Colorblind-safe earthy/warm palette (zero blue); paired with text labels for WCAG 1.4.1 */
+:root {
+  --dot-journal: #1b7f5c;
+  --dot-review: #b85d19;
+  --dot-essay: #8c3b6b;
+  --dot-thesis: #6c6a2b;
+  --dot-conference: #7a5c49;
+  --dot-correspondence: #a35c1e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --dot-journal: #4ecba0;
+    --dot-review: #e69f5c;
+    --dot-essay: #d48cb8;
+    --dot-thesis: #c5c26b;
+    --dot-conference: #c8a690;
+    --dot-correspondence: #e09d5e;
+  }
+}
+
+:root[data-theme="dark"] {
+  --dot-journal: #4ecba0;
+  --dot-review: #e69f5c;
+  --dot-essay: #d48cb8;
+  --dot-thesis: #c5c26b;
+  --dot-conference: #c8a690;
+  --dot-correspondence: #e09d5e;
+}
+
+.type-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.type-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.type-filter-btn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.type-filter-btn[aria-pressed="true"] {
+  background: var(--surface-subtle);
+  border-color: var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.type-dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.type-dot-journal { background: var(--dot-journal); }
+.type-dot-review { background: var(--dot-review); }
+.type-dot-essay { background: var(--dot-essay); }
+.type-dot-thesis { background: var(--dot-thesis); }
+.type-dot-conference { background: var(--dot-conference); }
+.type-dot-correspondence { background: var(--dot-correspondence); }
+
+.pub-row {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 1fr);
+  gap: 6px 20px;
+  align-items: baseline;
+}
+
+.pub-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.pub-body {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .pub-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
