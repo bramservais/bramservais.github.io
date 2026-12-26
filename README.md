@@ -19,4 +19,5 @@ Bram Servais is a bioengineer working across micro- and nanotechnology, alternat
 ## Public Writing
 
 - Servais, B. (2025). How scientists are growing computers from human brain cells – and why they want to keep doing it. *The Conversation*. [DOI](https://doi.org/10.64628/AA.vqh5jwag7)
+- Servais, B. (2025). Chipping away at Australia’s new frontier in biomedical research. *Science Victoria*, November / December 2025, pp. 9–11.
 - Servais, B. (2025). The merits of mediocrity. *Science Victoria*, September / October 2025, pp. 22–23.
