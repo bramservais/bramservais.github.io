@@ -541,6 +541,9 @@ figcaption strong {
   --dot-thesis: #6c6a2b;
   --dot-conference: #7a5c49;
   --dot-correspondence: #a35c1e;
+  --dot-interview: #2a7b6f;
+  --dot-talk: #b85d19;
+  --dot-volunteering: #6c6a2b;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -551,6 +554,9 @@ figcaption strong {
     --dot-thesis: #c5c26b;
     --dot-conference: #c8a690;
     --dot-correspondence: #e09d5e;
+    --dot-interview: #5cc4b4;
+    --dot-talk: #e69f5c;
+    --dot-volunteering: #c5c26b;
   }
 }
 
@@ -561,6 +567,9 @@ figcaption strong {
   --dot-thesis: #c5c26b;
   --dot-conference: #c8a690;
   --dot-correspondence: #e09d5e;
+  --dot-interview: #5cc4b4;
+  --dot-talk: #e69f5c;
+  --dot-volunteering: #c5c26b;
 }
 
 .type-filters {
@@ -611,6 +620,9 @@ figcaption strong {
 .type-dot-thesis { background: var(--dot-thesis); }
 .type-dot-conference { background: var(--dot-conference); }
 .type-dot-correspondence { background: var(--dot-correspondence); }
+.type-dot-interview { background: var(--dot-interview); }
+.type-dot-talk { background: var(--dot-talk); }
+.type-dot-volunteering { background: var(--dot-volunteering); }
 
 .pub-row {
   display: grid;
